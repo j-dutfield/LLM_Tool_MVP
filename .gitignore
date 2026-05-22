@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Virtual environments
+.env
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# CLAUDE local
+CLAUDE.local.md
+
+# macOS
+.DS_Store
+
+.*cache
+
+
+
+uv.lock
+
+# Logs
+logs/*.jsonl
